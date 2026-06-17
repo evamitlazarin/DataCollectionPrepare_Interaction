@@ -1,5 +1,5 @@
 # Interaction Data Collector
-# 🍎 EVAMITLAZARIN 2025 sep
+### 🍎 EVAMITLAZARIN 2025 sep
 
 Collects and prepares user interaction data — **clicks**, **reading time**, and **answers to exercises** — using **pandas** and **SQLAlchemy**.
 
